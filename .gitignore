@@ -1,0 +1,13 @@
+# 这是一部分核心的忽略列表
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.private
+*.private.meta
+^*.core
+*.crash

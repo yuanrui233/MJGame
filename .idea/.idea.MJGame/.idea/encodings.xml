@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" addBOMForNewFiles="with BOM under Windows, with no BOM otherwise">
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/Hall/HallButtonManager1.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/EventCenter.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/LoginSystem.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/MainPageButtons.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/RegisterSystem.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/ScenceLoader.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/UIAnimationHelper.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoandRe_1/UIManager.cs" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/Assets/Scripts/LoginUI/UIAnimationHelper.cs" charset="GBK" />
+    <file url="PROJECT" charset="GBK" />
+  </component>
+</project>

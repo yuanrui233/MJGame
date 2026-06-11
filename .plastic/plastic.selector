@@ -1,0 +1,4 @@
+repository "MJGame@tj_the_xihua_killers@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
